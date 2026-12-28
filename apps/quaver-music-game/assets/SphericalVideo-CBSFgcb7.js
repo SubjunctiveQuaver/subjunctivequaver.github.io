@@ -1,0 +1,1 @@
+import{L as e}from"./Allocation-BSfIGCBJ.js";var t=[`rectangular`,`equirectangular`,`cubemap`,`mesh`];function n(t){if(t.length<20||t[0]!==0)return;let[n,r,i,a]=[4,8,12,16].map(n=>e.get(t,n)/2**32);return{top:n,bottom:r,left:i,right:a}}export{n,t};

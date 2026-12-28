@@ -1,7 +1,7 @@
 ---
 title: About
 icon: fas fa-info
-order: 4
+order: 5
 ---
 
 **Welcome to my blog, *Forms and Formation*!**

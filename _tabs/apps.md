@@ -1,26 +1,13 @@
-\---
-
+---
 layout: page
-
 title: Apps
-
 icon: fas fa-th-large
-
-order: 5
-
+order: 4
 permalink: /apps/
+---
 
-\---
-
-
-
-\## Quaver
-
-
+## Quaver
 
 Quaver is a browser-based song-guessing game that uses audio files from your device.
 
-
-
-{{ '/apps/quaver-music-game/' | relative\_url }}
-
+[Play Quaver]({{ '/apps/quaver-music-game/' | relative_url }})

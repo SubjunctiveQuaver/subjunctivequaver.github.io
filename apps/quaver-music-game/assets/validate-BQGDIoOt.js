@@ -1,1 +1,0 @@
-import{J as e}from"./Allocation-AT5Y_D7Y.js";function t(e,t){if(!Number.isSafeInteger(e)||e<0)throw RangeError(`${t} must be a non-negative safe integer`)}function n(e,t){if(e<t)throw Error("`options.position` must be equal or greater than `tokenizer.position`")}function r(t,n){if(!n.mayBeLess&&t<n.length)throw new e;return t}export{n,t as r,r as t};
