@@ -1,5 +1,7 @@
 \---
 
+layout: page
+
 title: Apps
 
 icon: fas fa-th-large
